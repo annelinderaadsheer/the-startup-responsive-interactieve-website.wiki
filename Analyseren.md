@@ -1,5 +1,12 @@
 # Analyseren
 
+## Mindmap
+
+### Miro board:
+
+<img width="1470" alt="Scherm­afbeelding 2024-01-12 om 11 40 36" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/c477bcc8-10ea-4d03-922b-e38933cecade">
+
+
 ## Debriefing
 
 ### Van Ons
