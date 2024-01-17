@@ -36,7 +36,7 @@ Verder moeten de volgende fases aan bod komen in het portaal:
 * Testen
 * Opgeleverd
 
-In de opzetfase moet de klant content voor zijn project kunnen oploaden zoals:
+In de opzetfase moet de klant content voor zijn project kunnen uploaden zoals:
 * Huisstijl
 * Huisstijlgids
 * Designbrief
