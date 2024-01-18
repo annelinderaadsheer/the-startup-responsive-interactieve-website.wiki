@@ -10,7 +10,8 @@
 
 
 ### Desktop Breakdown
-<img width="1033" alt="Scherm­afbeelding 2024-01-16 om 12 11 16" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/b664daa4-c4f2-4d98-a8ee-f9c4caa2e396">
+<img width="1027" alt="Scherm­afbeelding 2024-01-18 om 10 39 12" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/297e2113-485a-48a9-8234-27435d7680cd">
+
 
 ### Zero state
 <img width="540" alt="Scherm­afbeelding 2024-01-17 om 12 06 35" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/9ecc23dc-40c0-498a-bcd0-68ca0d9104d8">
