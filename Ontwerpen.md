@@ -14,5 +14,4 @@
 
 
 ### Zero state
-<img width="540" alt="Scherm­afbeelding 2024-01-17 om 12 06 35" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/9ecc23dc-40c0-498a-bcd0-68ca0d9104d8">
-
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 11 20 36" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/57db3e84-6648-4587-9968-951f1a59ebb4">
