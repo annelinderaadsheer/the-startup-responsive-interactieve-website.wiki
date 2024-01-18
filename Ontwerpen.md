@@ -14,10 +14,11 @@ We moeten voor de opdrachtgever een portaal maken waar klanten de fases van hun 
 
 ### Desktop Breakdown
 Uiteindelijk heb ik een breakdown schets gemaakt voor desktop. Bij deze schets heb ik alvast zoveel mogelijk code opgeschreven die ik kan toepassen tijdens het bouwen.
+Ik wil graag grid toepassen voor de structuur en lay-out. Ook zie je op de breakdown schets dat ik voor het menu gebruik wil maken van menuToggle voor het gebruiken van de navigatie van de website. 
 <img width="1027" alt="Scherm­afbeelding 2024-01-18 om 10 39 12" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/297e2113-485a-48a9-8234-27435d7680cd">
 
 
 ### Zero state
-Voor de interactie heb ik een Zero State schets gemaakt. De interactie die ik wil gaan toepassen is een hamburger menu op de home pagina die openklapt met verschillende opties. Via die opties kun je naar een andere pagina op de site.
+Voor de interactie heb ik een Zero State schets gemaakt. De interactie die ik wil gaan toepassen is een hamburger menu op de home pagina die openklapt met verschillende opties. Wanneer de gebruiker op de menu-toggle klikt of tikt, klapt het menu uit en wordt het zichtbaar.
 
 <img width="500" alt="Scherm­afbeelding 2024-01-18 om 11 20 36" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/57db3e84-6648-4587-9968-951f1a59ebb4">
