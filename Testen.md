@@ -5,7 +5,7 @@ Je zit op een klanten portaal waarop je eenvoudig je wensen voor jou project kan
 ## Taken die ik wil testen
 * Responsive
 * article:hover
-* lees-meer 
+* lees-meer klik element
 
 ## Scenario's
 * Mobile first
