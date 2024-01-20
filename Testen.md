@@ -31,7 +31,15 @@ Je zit op een klanten portaal waarop je eenvoudig je wensen voor jou project kan
 * Patrick: Lees meer tekst veranderen naar 'Ontdek de fases'.
 * Jesse: Lees meer knop werkt nog niet maar is duidelijk te vinden. - De lijn boven het lees meer element bij alle fases gelijk maken met position absolute.
 
-## HTML Validator
+## HTML W3C Validator
+Ik heb bij mijn eigen website de W3C Validator gebruikt om te controleren of mijn HTML voldoet aan de standaarden.
+
+<img width="1470" alt="Scherm­afbeelding 2024-01-20 om 14 23 50" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/c14a4dcc-7ec3-4beb-b518-3af0bdcf7387">
+
+Bij mij kwam als error naar boven dat er geen spaties in de naam van de afbeelding mogen staan.
+Ik heb in plaats van spaties nu bij alle afbeeldingen streepjes (-) toegevoegd en is het probleem opgelost.
+
+
 
 
 
