@@ -39,6 +39,15 @@ Ik heb bij mijn eigen website de W3C Validator gebruikt om te controleren of mij
 Bij mij kwam als error naar boven dat er geen spaties in de naam van de afbeelding mogen staan.
 Ik heb in plaats van spaties nu bij alle afbeeldingen streepjes (-) toegevoegd en is het probleem opgelost.
 
+## Code review bij 3 andere studenten
+
+1. Hadil | Project Label A
+
+<img width="1382" alt="Scherm­afbeelding 2024-01-20 om 15 04 09" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/74cf1590-886b-4657-a486-01a5749ab565">
+
+2.
+
+3.
 
 
 
