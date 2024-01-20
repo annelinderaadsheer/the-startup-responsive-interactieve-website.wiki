@@ -10,6 +10,11 @@ Je zit op een klanten portaal waarop je eenvoudig je wensen voor jou project kan
 ## Scenario's
 1. Als gebruiker wil ik mijn website ook op mijn mobiel kunnen gebruiken.
 2. De verschillende fases die doorlopen worden in het project moeten duidelijk te zien zijn in het portaal.
+* Opzet
+* Design
+* Development
+* Testen
+* Oplevering
 3. Als je deze fase gevonden hebt kun je naar de pagina waar alle informatie hierover te zien is.
 
 ## Proef-test de scenario's
@@ -25,5 +30,8 @@ Je zit op een klanten portaal waarop je eenvoudig je wensen voor jou project kan
 > 3. Als je deze fase gevonden hebt kun je naar de pagina waar alle informatie hierover te zien is.
 * Patrick: Lees meer tekst veranderen naar 'Ontdek de fases'.
 * Jesse: Lees meer knop werkt nog niet maar is duidelijk te vinden. - De lijn boven het lees meer element bij alle fases gelijk maken met position absolute.
+
+## HTML Validator
+
 
 
