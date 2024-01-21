@@ -41,13 +41,22 @@ Ik heb in plaats van spaties nu bij alle afbeeldingen streepjes (-) toegevoegd e
 
 ## Code review bij 3 andere studenten
 
-1. Hadil | Project Label A
+Doormiddel van de W3C Validator heb ik bij 3 willekeurige studenten naar hun code gekeken en Issues ingeschoten.
+
+1. Hadil | Project: Label A
 
 <img width="1382" alt="Scherm­afbeelding 2024-01-20 om 15 04 09" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/74cf1590-886b-4657-a486-01a5749ab565">
 
-2.
+2. Ilona | Project: Funda
 
-3.
+<img width="1381" alt="Scherm­afbeelding 2024-01-21 om 10 08 27" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/1401d2dd-45d7-45c8-89c5-b8985308a910">
+
+3. Damian | Project: Enrise
+
+<img width="1381" alt="Scherm­afbeelding 2024-01-21 om 10 17 37" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/0807c593-45f7-4997-89f3-79b21aa9c011">
+
+
+
 
 
 
