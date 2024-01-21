@@ -53,7 +53,7 @@ Doormiddel van de W3C Validator heb ik bij 3 willekeurige studenten naar hun cod
 
 <img width="751" alt="Scherm­afbeelding 2024-01-21 om 10 29 41" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/06c57c5f-1be0-41e4-8cbe-683afb0a5fd1">
 
-Hadil heeft een interactie toegevoegd doormiddel van JS. Ze heeft een hamburger menu gemaakt die ook voor mobile responsive is. 
+Hadil heeft als interactie een hamburger menu gemaakt die ook voor mobile responsive is. 
 Ze heeft een event listener toegevoegd aan de hamburger knop. Wanneer er zo dus op de hamburger wordt geklikt, wordt in CSS de klasse 'active' aan/uit geschakeld door classList.toggle().
 Ik vind dit slim gecodeerd en ik was zelf ook van plan om een hamburger menu toe te voegen als interactie, dus ik kan dit zeker gebruiken als voorbeeld.
 
@@ -63,6 +63,10 @@ Ik vind dit slim gecodeerd en ik was zelf ook van plan om een hamburger menu toe
 
 **JS**
 
+<img width="845" alt="Scherm­afbeelding 2024-01-21 om 10 43 47" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/444d791c-1c2a-449c-b7d1-c42191a3a2eb">
+
+Ilona heeft als interactie een 'Lees meer' link toegevoegd dat als er op 'Lees meer' wordt geklikt, de beschrijving wordt uitgeklapt of ingeklapt. 
+De laatste regel 'return false;' kende ik nog niet. Door deze code kun je als je op de link klikt, je niet zomaar op een andere pagina terecht kan komen.
 
 
 3. Damian | Project: Enrise
