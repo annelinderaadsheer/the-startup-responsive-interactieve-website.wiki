@@ -45,11 +45,24 @@ Doormiddel van de W3C Validator heb ik bij 3 willekeurige studenten naar hun cod
 
 1. Hadil | Project: Label A
 
+**Issue**
+
 <img width="1382" alt="Scherm­afbeelding 2024-01-20 om 15 04 09" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/74cf1590-886b-4657-a486-01a5749ab565">
+
+**JS**
+
+Hadil heeft een interactie toegevoegd doormiddel van JS. Ze heeft een hamburger menu gemaakt die ook voor mobile responsive is. 
+Ze heeft een event listener toegevoegd aan de hamburger knop. Wanneer er zo dus op de hamburger wordt geklikt, wordt in CSS de klasse "active" aan/uit geschakeld door classList.toggle().
+
+<img width="751" alt="Scherm­afbeelding 2024-01-21 om 10 29 41" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/06c57c5f-1be0-41e4-8cbe-683afb0a5fd1">
 
 2. Ilona | Project: Funda
 
 <img width="1381" alt="Scherm­afbeelding 2024-01-21 om 10 08 27" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/1401d2dd-45d7-45c8-89c5-b8985308a910">
+
+**JS**
+
+
 
 3. Damian | Project: Enrise
 
