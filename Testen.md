@@ -43,7 +43,7 @@ Ik heb in plaats van spaties nu bij alle afbeeldingen streepjes (-) toegevoegd e
 
 Doormiddel van de W3C Validator heb ik bij 3 willekeurige studenten naar hun code gekeken en Issues ingeschoten.
 
-1. Hadil | Project: Label A
+### 1. Hadil | Project: Label A
 
 **Issue**
 
@@ -57,7 +57,7 @@ Hadil heeft als interactie een hamburger menu gemaakt die ook voor mobile respon
 Ze heeft een event listener toegevoegd aan de hamburger knop. Wanneer er zo dus op de hamburger wordt geklikt, wordt in CSS de klasse 'active' aan/uit geschakeld door classList.toggle().
 Ik vind dit slim gecodeerd en ik was zelf ook van plan om een hamburger menu toe te voegen als interactie, dus ik kan dit zeker gebruiken als voorbeeld.
 
-2. Ilona | Project: Funda
+### 2. Ilona | Project: Funda
 
 <img width="1381" alt="Scherm­afbeelding 2024-01-21 om 10 08 27" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/1401d2dd-45d7-45c8-89c5-b8985308a910">
 
@@ -69,15 +69,18 @@ Ilona heeft als interactie een 'Lees meer' link toegevoegd dat als er op 'Lees m
 De laatste regel 'return false;' kende ik nog niet. Door deze code kun je als je op de link klikt, je niet zomaar op een andere pagina terecht kan komen.
 
 
-3. Damian | Project: Enrise
+### 3. Damian | Project: Enrise
 
 <img width="1381" alt="Scherm­afbeelding 2024-01-21 om 10 17 37" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/0807c593-45f7-4997-89f3-79b21aa9c011">
 
 **JS**
 
+<img width="805" alt="Scherm­afbeelding 2024-01-23 om 19 06 34" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/4f8fc0c0-7d31-4c0e-9365-1f7f782de8e0">
+
+
 Damain heeft als interactie een 'Download' knop toegevoegd dat als er op 'Download' wordt geklikt, er een soort formulier wordt uitgeklapt waar je een aantal gegevens kan invullen. Ik vind dit heel handig bedacht, omdat er zo niet ongevraagd onnodig veel informatie op de website staat, maar alleen zodra je hier op drukt.
 
-Het stukje code 'style.display' is hier een handige manier om te bepalen of bepaalde dingen op de website te zien zijn of niet. Als je op de knop klikt, verandert de code de eigenschap display van bepaalde onderdelen. Zo worden sommige dingen zichtbaar ('block') en andere worden niet zichtbaar ('none'). 
+Het stukje code 'style.display' is hier een handige manier voor om te bepalen of bepaalde dingen op de website te zien zijn of niet. Als je op de knop klikt, verandert de code de eigenschap display van bepaalde onderdelen. Zo worden sommige dingen zichtbaar en andere worden niet zichtbaar. 
 
 
 
