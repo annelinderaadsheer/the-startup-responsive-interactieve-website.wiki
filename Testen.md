@@ -73,6 +73,12 @@ De laatste regel 'return false;' kende ik nog niet. Door deze code kun je als je
 
 <img width="1381" alt="Scherm­afbeelding 2024-01-21 om 10 17 37" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/0807c593-45f7-4997-89f3-79b21aa9c011">
 
+**JS**
+
+Damain heeft als interactie een 'Download' knop toegevoegd dat als er op 'Download' wordt geklikt, er een soort formulier wordt uitgeklapt waar je een aantal gegevens kan invullen. Ik vind dit heel handig bedacht, omdat er zo niet ongevraagd onnodig veel informatie op de website staat, maar alleen zodra je hier op drukt.
+
+Het stukje code 'style.display' is hier een handige manier om te bepalen of bepaalde dingen op de website te zien zijn of niet. Als je op de knop klikt, verandert de code de eigenschap display van bepaalde onderdelen. Zo worden sommige dingen zichtbaar ('block') en andere worden niet zichtbaar ('none'). 
+
 
 
 
