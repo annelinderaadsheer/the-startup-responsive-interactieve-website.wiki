@@ -1,6 +1,6 @@
 # Integreren
 
-In de integratiefase heb ik alle aanpassingen die ik tijdens de DLC heb doorlopen doorgevoerd, zodat iedereen ze live kan zien.
+In de integratiefase heb ik alle aanpassingen die ik tijdens de DLC heb doorlopen doorgevoerd, zodat iedereen deze live kan zien.
 
 ## Aanpak Integratiefase
 
