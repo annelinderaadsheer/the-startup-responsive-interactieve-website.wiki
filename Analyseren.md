@@ -4,8 +4,13 @@
 
 ### Miro board:
 
+We hebben eerst een mindmap gemaakt met ons groepje van alle informatie die we al hadden van Van Ons. De informatie die we nog niet hadden, hebben we opgevraagd tijdens de briefing om zo een goede analyse te doen.
+
 <img width="1470" alt="Scherm­afbeelding 2024-01-12 om 11 40 36" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/c477bcc8-10ea-4d03-922b-e38933cecade">
 
+## Briefing
+
+In de briefing heeft de opdrachtgever vertelt over wat ze van ons verwachten. Bijvoorbeeld over de huisstijl en welke informatie er op de website komt te staan. Een goede briefing is belangrijk om ervoor te zorgen dat de website precies wordt zoals de opdrachtgever het verwacht van ons.
 
 ## Debriefing
 
