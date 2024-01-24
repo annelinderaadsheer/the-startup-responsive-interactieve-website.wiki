@@ -19,11 +19,13 @@ Ik wil graag grid toepassen voor de structuur en lay-out. Ook zie je op de break
 
 
 ### Zero state
+
 Voor de interactie heb ik een Zero State schets gemaakt. De interactie die ik wil gaan toepassen is een hamburger menu op de home pagina die openklapt met verschillende opties. Wanneer de gebruiker op de menu-toggle klikt of tikt, klapt het menu uit en wordt het zichtbaar.
 
 <img width="500" alt="Scherm­afbeelding 2024-01-18 om 11 20 36" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/57db3e84-6648-4587-9968-951f1a59ebb4">
 
 ### Wiki schets
+
 Voor het in kaart brengen van hoe mijn ideale Wiki eruit ziet heb ik 2 schetsen gemaakt voor een ideale documentatie. Vervolgens heb ik samen met Robby deze schetsen gepresenteerd aan onze Squad. 
 
 <img width="544" alt="Scherm­afbeelding 2024-01-24 om 11 55 43" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/3b4e41cc-3fec-4a09-b28a-f233b08e2ef0">
