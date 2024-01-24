@@ -10,7 +10,7 @@ We hebben eerst een mindmap gemaakt met ons groepje van alle informatie die we a
 
 ## Briefing
 
-In de briefing heeft de opdrachtgever vertelt over wat ze van ons verwachten. Bijvoorbeeld over de huisstijl en welke informatie er op de website komt te staan. Een goede briefing is belangrijk om ervoor te zorgen dat de website precies wordt zoals de opdrachtgever het verwacht van ons.
+In de briefing heeft de opdrachtgever vertelt over wat ze van ons verwachten. Bijvoorbeeld over de huisstijl en welke informatie er op de website komt te staan. Een goede briefing is belangrijk om ervoor te zorgen dat de website precies wordt zoals de opdrachtgever het voor ogen ziet.
 
 ## Debriefing
 
