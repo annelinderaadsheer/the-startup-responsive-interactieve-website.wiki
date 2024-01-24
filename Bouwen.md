@@ -9,5 +9,11 @@ Hiervoor heb ik bijvoorbeeld de juiste elementen gebruikt, gebruik gemaakt van a
 
 <img width="733" alt="Scherm­afbeelding 2024-01-24 om 19 26 58" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/741b2def-ebbf-490c-922f-264454a998f8">
 
+## CSS
+In mijn CSS heb ik gebruik gemaakt van custom properties. Zo behoud je overzicht in je code en kun je gemakkelijk meerdere wijzigingen in één keer doorbrengen. Ook heb ik bij mijn CSS gebruik gemaakt van comments.
+
+<img width="807" alt="Scherm­afbeelding 2024-01-24 om 19 34 25" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/ba689eb4-49dc-41a7-995e-58bbcfb180c3">
+
+
 
  
