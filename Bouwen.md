@@ -14,6 +14,7 @@ In mijn CSS heb ik gebruik gemaakt van custom properties. Zo behoud je overzicht
 
 <img width="807" alt="Scherm­afbeelding 2024-01-24 om 19 34 25" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/ba689eb4-49dc-41a7-995e-58bbcfb180c3">
 
+## JS
 
 
  
