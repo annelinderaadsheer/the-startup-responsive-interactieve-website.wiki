@@ -30,6 +30,6 @@ Voor het in kaart brengen van hoe mijn ideale Wiki eruit ziet heb ik 2 schetsen 
 
 <img width="529" alt="Scherm­afbeelding 2024-01-24 om 11 55 51" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/2dea2def-2cd7-4573-908e-ff825407f3d7">
 
-We hebben de standaard Inhoudsopgave met gebruik van de DLC toegepast, en een nieuw idee om de documentatie met weken bij te houden, en deze weken onder te verdelen in dagen. Om zo per dag bij te kunnen houden waar je mee bezig bent geweest.
+We hebben de standaard Inhoudsopgave met gebruik van de DLC toegepast, en een nieuw idee om de documentatie door middel van weken bij te houden. Het idee is om deze weken dan onder te verdelen in dagen. Om zo per dag bij te kunnen houden waar je mee bezig bent geweest.
 
 
