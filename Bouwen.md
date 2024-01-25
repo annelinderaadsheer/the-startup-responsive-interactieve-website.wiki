@@ -9,7 +9,7 @@ Door gebruik te maken van media queries is de website responsief op verschillend
 
 <img width="628" alt="Scherm­afbeelding 2024-01-25 om 10 12 01" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/b6f6036f-67ed-4569-b8ae-575e7f8cc04e">
 
-Ik heb bij mijn code ook comments toegevoegd zodat je precies kunt zien wat er gebeurd met de content binnen het scherm bij het hoeveel aantal pixels.
+Ik heb bij mijn code ook comments toegevoegd zodat je precies kunt zien wat er gebeurd met de kolommen bij het hoeveel aantal pixels.
 
 ## HTML
 Bij het schrijven van mijn HTML heb ik gelet om een logische en semantisch structuur te creëren.
