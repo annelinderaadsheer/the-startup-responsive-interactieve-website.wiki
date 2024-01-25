@@ -24,6 +24,7 @@ In mijn CSS heb ik gebruik gemaakt van custom properties. Via Custom properties 
 <img width="807" alt="Scherm­afbeelding 2024-01-24 om 19 34 25" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/ba689eb4-49dc-41a7-995e-58bbcfb180c3">
 
 ## JS
+Als interactie heb ik gekozen voor een hamburger menu dat in en uitgeklapt kan worden.
 Ik heb gebruik gemaakt van het 3 stappenplan. Ik ben eerst begonnen met de stappen voor mezelf uit te schrijven. Daarna ben ik dit gaan proberen uit te schrijven in code.
 
 * Het element zoeken
