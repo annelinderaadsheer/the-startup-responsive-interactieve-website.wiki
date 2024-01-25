@@ -5,11 +5,17 @@ In de bouwfase begin ik met HTML, gebruik ik daarna CSS voor de styling, en ga i
 
 ## Mobile First
 Tijdens het schetsen heb ik een schets voor Desktop en Mobile first gemaakt. Ik vind het belangrijk dat de website responsive zal zijn. Ik heb hiervoor tijdens het bouwen gebruik gemaakt van media queries en grid.
-Door gebruik te maken van media queries is de website responsief op verschillende schermgroottes, waarbij alle content automatisch wordt aangepast op het schermgrootte. Met grid heb ik de rijen en kolommen gebouwd.
+Door gebruik te maken van media queries is de website responsief op verschillende schermgroottes, waarbij alle content automatisch wordt aangepast op het schermgrootte. Ik heb voor het mobile-first 'min-width' gebruikt. Met grid heb ik de rijen en kolommen gebouwd.
 
 <img width="628" alt="Scherm­afbeelding 2024-01-25 om 10 12 01" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/b6f6036f-67ed-4569-b8ae-575e7f8cc04e">
 
 Ik heb bij mijn code ook comments toegevoegd zodat je precies kunt zien wat er gebeurd met de kolommen bij het hoeveel aantal pixels.
+
+## Custom properties
+Voor een gestructureerde CSS heb ik gebruik gemaakt van costum properties. Ik heb hiervoor bepaalde kleuren en lettertype uit de huisstijl van de opdrachtgever gehaald.
+
+<img width="780" alt="Scherm­afbeelding 2024-01-25 om 10 59 29" src="https://github.com/annelinderaadsheer/the-startup-responsive-interactieve-website/assets/144004885/180b7a0c-3b2a-44ec-8d5b-f1b329104000">
+
 
 ## HTML
 Bij het schrijven van mijn HTML heb ik gelet om een logische en semantisch structuur te creëren.
