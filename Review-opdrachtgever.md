@@ -5,4 +5,4 @@
 ## Presentatie
 Vandaag heb ik voor de opdrachtgever mijn werk waar ik de afgelopen sprint aan heb gewerkt gepresenteerd. Hiervoor ben ik weer naar het hoofdkantoor gegaan, en heb ik dit aan de opdrachtgever en een paar mede-studenten laten zien. Ik heb voor 'Van Ons' een krantenportaal gebouwd waar een paar eisen aan moesten voldoen.
 
-Tijdens de presentatie heb ik alle stappen die ik doorlopen heb van de DLC uitgelegd. Ik heb de website Desktop en Mobile First laten zien. Ook heb ik mijn interactie laten zien.
+Tijdens de presentatie heb ik alle stappen die ik doorlopen van de DLC uitgelegd. Ik heb de website Desktop en Mobile First laten zien. Ook heb ik mijn interactie laten zien.
