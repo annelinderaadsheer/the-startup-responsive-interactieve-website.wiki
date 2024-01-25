@@ -3,6 +3,10 @@
 ## Bouwfase
 In de bouwfase begin ik met HTML, gebruik ik daarna CSS voor de styling, en ga ik vervolgens aan de slag met Javascript voor een interactieve functie. Ik haal mijn Breakdown schets erbij om zo gelijk te weten waar ik mee kan beginnen met bouwen.
 
+## Mobile First
+Tijdens het schetsen heb ik een schets voor Desktop en Mobile first gemaakt. Ik vind het belangrijk dat de website responsive zal zijn. Ik heb hiervoor tijdens het bouwen gebruik gemaakt van media queries en grid.
+Door gebruik te maken van media queries is de website responsief op verschillende schermgroottes, waarbij alle content automatisch wordt aangepast op het schermgrootte. Met grid heb ik de rijen en kolommen gebouwd.
+
 ## HTML
 Bij het schrijven van mijn HTML heb ik gelet om een logische en semantisch structuur te creëren.
 Hiervoor heb ik bijvoorbeeld de juiste elementen gebruikt, gebruik gemaakt van attributen en comments bij mijn code toegevoegd.
