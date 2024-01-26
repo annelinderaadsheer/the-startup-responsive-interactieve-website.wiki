@@ -17,6 +17,5 @@ Tijdens de presentatie heb ik alle stappen die ik doorlopen van de DLC uitgelegd
 
 ### Tops
 * De fases zijn duidelijk te zien op de homepagina
-* Je hebt mooie hover effects gebruikt
 
 De feedback die ik heb gekregen neem ik mee.
