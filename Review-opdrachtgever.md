@@ -11,7 +11,7 @@ Tijdens de presentatie heb ik alle stappen die ik doorlopen van de DLC uitgelegd
 
 ### Tips
 * Beter op kleurcontrast letten - zwart op donkerblauw is lastig te zien
-* De achtergrond kleur grijs lijkt een verouderde kleur - lichtere kleur grijs gebruiken zal het wat moderner maken
+* De achtergrond kleur grijs lijkt een verouderde kleur - lichtere kleur grijs gebruiken zal het wat hipper maken
 * De horizontale lijnen in de article fases allemaal op dezelfde hoogte maken
 * Probeer iets meer de huisstijl aan te houden
 
