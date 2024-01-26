@@ -14,6 +14,7 @@ Tijdens de presentatie heb ik alle stappen die ik doorlopen van de DLC uitgelegd
 * De achtergrond kleur grijs lijkt een verouderde kleur - lichtere kleur grijs gebruiken zal het wat hipper maken
 * De horizontale lijnen in de article fases allemaal op dezelfde hoogte maken
 * Probeer iets meer de huisstijl aan te houden
+* Gebruik Figma voor schetsen
 
 ### Tops
 * De fases zijn duidelijk te zien op de homepagina
